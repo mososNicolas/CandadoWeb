@@ -6,7 +6,7 @@ android {
     namespace = "com.personal.candadoweb"
     compileSdk = 36
     defaultConfig {
-        applicationId = "com.personal.candadoweb"
+        applicationId = "io.github.mososnicolas.candadoweb"
         minSdk = 34
         targetSdk = 36
         versionCode = 1
