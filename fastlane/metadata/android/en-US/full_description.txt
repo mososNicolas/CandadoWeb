@@ -1,0 +1,10 @@
+CandadoWeb blocks websites in your browsers to help you resist impulses.
+
+* Blocked entries cannot be removed or edited from the app
+* Guards its own system settings, unlocked for 60 seconds by solving a math challenge
+* Password-protected blocklist view
+* No Internet permission and no tracking
+
+Uses an accessibility service to read the browser address bar and Settings screens, and device administrator to prevent direct uninstallation. Everything stays on your device.
+
+This adds friction; it is not a security boundary. Safe mode and ADB bypass it, and native apps are not blocked.
