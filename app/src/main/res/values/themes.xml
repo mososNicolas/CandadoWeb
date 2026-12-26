@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.CandadoWeb" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">#121212</item>
+        <item name="android:colorAccent">#E0E0E0</item>
+    </style>
+</resources>

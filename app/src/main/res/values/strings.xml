@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CandadoWeb</string>
+    <string name="acc_desc">Reads the address bar and Settings screens to block sites and protect the app. Sends no data.</string>
+    <string name="status_armed">Protection armed · 3/3 permissions active</string>
+    <string name="status_incomplete">Setup incomplete · %1$d/%2$d permissions active</string>
+    <string name="review">Review permissions</string>
+    <string name="collapse">Hide permissions</string>
+    <string name="perm_admin">Device administrator</string>
+    <string name="perm_accessibility">Accessibility service</string>
+    <string name="perm_overlay">Display over other apps</string>
+    <string name="perm_granted">%1$s: active</string>
+    <string name="perm_missing">%1$s: required</string>
+    <string name="restricted_hint">Installed from an APK and Accessibility is greyed out? Open App info, menu, Allow restricted settings.</string>
+    <string name="app_info">Open app info</string>
+    <string name="section_block">Block a site</string>
+    <string name="input_hint">Domain or keyword</string>
+    <string name="block_forever">Block permanently</string>
+    <string name="section_list">Blocklist</string>
+    <string name="list_protected">Password protected</string>
+    <string name="list_empty">No entries</string>
+    <string name="show_list">Show list</string>
+    <string name="hide_list">Hide list</string>
+    <string name="change_password">Change password</string>
+    <string name="section_settings">System settings</string>
+    <string name="unlock">Unlock Settings for 60 s</string>
+    <string name="confirm_title">Block \"%1$s\"?</string>
+    <string name="confirm_message">It cannot be removed or edited from the app.</string>
+    <string name="invalid_pattern">At least 4 characters, no spaces</string>
+    <string name="accept">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="challenge_title">Challenge</string>
+    <string name="challenge_body">Solve the system:\n%1$s\n\nAnswer: (%2$d·x·y + %3$d·z²) mod %4$d</string>
+    <string name="wrong_answer">Wrong answer</string>
+    <string name="pw_create">Create a password</string>
+    <string name="pw">Password</string>
+    <string name="pw_repeat">Repeat password</string>
+    <string name="pw_rule">At least 4 characters, and both must match</string>
+    <string name="pw_wrong">Wrong password</string>
+    <string name="pw_current">Current password</string>
+    <string name="pw_new">New password</string>
+    <string name="pw_changed">Password changed</string>
+    <string name="pw_create_first">Create it first with Show list</string>
+    <string name="blocked_title">Blocked</string>
+    <string name="blocked_message">The urge will pass.</string>
+    <string name="go_home">Go to home screen</string>
+    <string name="reason_site">Blocked site (%1$s)</string>
+    <string name="reason_settings">Protected settings (%1$s)</string>
+    <string name="admin_warning">You are about to remove impulse protection. Continue?</string>
+</resources>
